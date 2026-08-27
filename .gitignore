@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.ipynb_checkpoints/
+
+# generated data & model artefacts (reproducible via `pvp all`)
+data/raw/*
+data/interim/*
+data/processed/*
+artifacts/*
+reports/*
+!**/.gitkeep

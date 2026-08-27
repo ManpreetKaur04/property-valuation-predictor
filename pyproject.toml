@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "property-valuation-predictor"
+version = "0.1.0"
+description = "ML dashboard that forecasts neighbourhood property values and flags price-drop risk from pricing, crime, school and macro data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Manpreet" }]
+keywords = ["real-estate", "machine-learning", "xgboost", "streamlit", "forecasting"]
+
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "xgboost>=2.1",
+    "streamlit>=1.40",
+    "altair>=5.3",
+    "joblib>=1.4",
+    "pyarrow>=16.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov>=5.0", "ruff>=0.6", "vl-convert-python>=1.7"]
+explain = ["shap>=0.46"]
+
+[project.scripts]
+pvp = "pvp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+filterwarnings = ["ignore::FutureWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]

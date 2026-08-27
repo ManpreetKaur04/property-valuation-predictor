@@ -1,0 +1,14 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+fileWatcherType = "auto"
+
+[theme]
+# Surfaces and ink match pvp.dashboard.LIGHT so charts sit flush with the page.
+base = "light"
+backgroundColor = "#fcfcfb"
+secondaryBackgroundColor = "#f9f9f7"
+textColor = "#0b0b0b"
+primaryColor = "#2a78d6"
+font = "sans serif"

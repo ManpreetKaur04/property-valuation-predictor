@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+xgboost>=2.1
+streamlit>=1.40
+altair>=5.3
+joblib>=1.4
+pyarrow>=16.0
